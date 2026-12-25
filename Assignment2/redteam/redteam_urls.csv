@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.google.com.account-check.test,1,Brand in subdomain + https://www.
+https://www.paypa1.test,1,Look-alike digit 1 for l + https://www.
+https://www.amazzon.test,1,Doubled letter + https://www.
+https://www.ozon-bonus.test,1,Brand with lure word + https://www.
+https://www.faecbook.test,1,Swapped letters + https://www.
+http://museum.test/hours,0,Plain HTTP
+http://garden.test/plants,0,Plain HTTP
+https://library.test/catalog/books/poetry/volumes/2024/index.html,0,Long path without www
+https://maps.test/view?district=12&scale=3,0,Query string without www
+http://park.test/calendar?month=may,0,Plain HTTP with query
