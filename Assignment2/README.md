@@ -25,7 +25,7 @@ The two predict commands work immediately with the saved models.
 
 Supply a url column or an events column with space-separated event IDs such as
 E5 E22 E5 E11 E9. The tool preserves input rows and adds score and alert.
-Positive labels mean phishing or anomaly. All ten manual cases use reserved
+Positive labels mean phishing or anomaly. All ten test cases use reserved
 .test names. Treat URLs as text only. Never open or resolve them.
 The first five rows are strings with phishing intent (brand imitation and lures).
 The last five represent benign public information pages.
